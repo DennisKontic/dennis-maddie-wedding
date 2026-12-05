@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Reply to Dennis and Maddie’s wedding invitation.">
+  <meta name="theme-color" content="#f8f5ec">
+  <title>RSVP | Dennis &amp; Maddie</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="wedding.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="monogram" href="index.html" aria-label="Dennis and Maddie, home">D<span>&amp;</span>M</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Wedding pages">
+        <a href="index.html">Home</a>
+        <a href="details.html">Details</a>
+        <a href="dress-code.html">Dress Code</a>
+        <a href="registry.html">Gift Registry</a>
+        <a href="qa.html">Q&A</a>
+        <a href="rsvp.html" class="nav-rsvp" aria-current="page">RSVP</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <header class="page-heading">
+      <h1>RSVP</h1>
+      </header>
+    <div class="wrap page-content">
+      <section class="panel rsvp-panel" aria-label="Reply to the invitation">
+        <p class="deadline" id="rsvp-deadline" hidden></p>
+        <div id="rsvp-pending">
+          <h2>RSVPs are coming soon</h2>
+          <p>We’ll share how to reply here.</p>
+        </div>
+        <a class="button" id="hosted-rsvp" hidden>Open RSVP Form <span aria-hidden="true">↗</span></a>
+        <form id="email-rsvp" hidden>
+          <label for="guest-name">Name as it appears on your invitation</label>
+          <input id="guest-name" name="guestName" autocomplete="name" maxlength="140" required>
+          <fieldset>
+            <legend>Will you attend?</legend>
+            <label class="radio"><input type="radio" name="attendance" value="Attending" required> Joyfully accepts</label>
+            <label class="radio"><input type="radio" name="attendance" value="Unable to attend" required> Regretfully declines</label>
+          </fieldset>
+          <div class="guest-fields" id="guest-fields" hidden>
+            <label for="guest-names">Other invited guests attending <span>(optional)</span></label>
+            <input id="guest-names" name="guestNames" maxlength="220" disabled>
+            <label for="dietary">Dietary requirements <span>(optional)</span></label>
+            <textarea id="dietary" name="dietary" rows="3" maxlength="400" disabled></textarea>
+          </div>
+          <p class="note">This opens your email app with your reply filled in. Send the email to complete your RSVP.</p>
+          <button class="button" type="submit">Open Email Draft <span aria-hidden="true">↗</span></button>
+        </form>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>With love, <em>Dennis &amp; Maddie</em></p>
+      <a href="qa.html">Wedding Q&amp;A</a>
+    </div>
+  </footer>
+</body>
+</html>

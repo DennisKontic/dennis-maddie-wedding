@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Find the date, venue and schedule for Dennis and Maddie’s wedding.">
+  <meta name="theme-color" content="#f8f5ec">
+  <title>Details | Dennis &amp; Maddie</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="wedding.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="monogram" href="index.html" aria-label="Dennis and Maddie, home">D<span>&amp;</span>M</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Wedding pages">
+        <a href="index.html">Home</a>
+        <a href="details.html" aria-current="page">Details</a>
+        <a href="dress-code.html">Dress Code</a>
+        <a href="registry.html">Gift Registry</a>
+        <a href="qa.html">Q&A</a>
+        <a href="rsvp.html" class="nav-rsvp">RSVP</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <header class="page-heading">
+      <h1>Wedding Details</h1>
+      </header>
+    <div class="wrap page-content">
+      <div class="details-grid">
+        <section class="panel">
+          <h2>When &amp; where</h2>
+          <dl class="facts">
+            <div><dt>Date</dt><dd data-wedding="date">To be shared</dd></div>
+            <div><dt>Venue</dt><dd data-wedding="venue.name">To be shared</dd></div>
+          </dl>
+          <p class="address" data-wedding="venue.address" hidden></p>
+          <a class="text-link" id="directions" hidden>Get directions <span aria-hidden="true">↗</span></a>
+        </section>
+        <section class="panel">
+          <h2>Schedule</h2>
+          <p id="schedule-pending">Ceremony and reception times will be posted here.</p>
+          <ol class="timeline" id="schedule" hidden></ol>
+        </section>
+      </div>
+      <section class="panel travel" id="travel" hidden>
+        <h2>Getting there</h2>
+        <p data-wedding="arrival" hidden></p>
+        <p data-wedding="parking" hidden></p>
+        <p data-wedding="travel" hidden></p>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>With love, <em>Dennis &amp; Maddie</em></p>
+      <a href="qa.html">Wedding Q&amp;A</a>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Welcome to Dennis and Maddie’s wedding website.">
+  <meta name="theme-color" content="#f8f5ec">
+  <title>Dennis &amp; Maddie | Wedding</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="wedding.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="monogram" href="index.html" aria-label="Dennis and Maddie, home">D<span>&amp;</span>M</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Wedding pages">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="details.html">Details</a>
+        <a href="dress-code.html">Dress Code</a>
+        <a href="registry.html">Gift Registry</a>
+        <a href="qa.html">Q&A</a>
+        <a href="rsvp.html" class="nav-rsvp">RSVP</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="cover wrap">
+      <div class="cover-copy">
+        <p class="eyebrow">We’re getting married</p>
+        <h1><span>Dennis</span> <span><em>&amp;</em> Maddie</span></h1>
+        <p class="cover-date" id="cover-date" hidden></p>
+        <p class="cover-venue" data-wedding="venue.name" hidden></p>
+        <p class="cover-note">We can’t wait to celebrate with you.</p>
+        <div class="actions">
+          <a class="button" href="details.html">Wedding Details <span aria-hidden="true">→</span></a>
+          <a class="button button-outline" href="rsvp.html">RSVP</a>
+        </div>
+      </div>
+      <div class="cover-art">
+        <img src="assets/wedding-flowers.webp" width="1040" height="1300" fetchpriority="high"
+          alt="Ivory garden roses and olive branches beside glowing candles">
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>With love, <em>Dennis &amp; Maddie</em></p>
+      <a href="qa.html">Wedding Q&amp;A</a>
+    </div>
+  </footer>
+</body>
+</html>
