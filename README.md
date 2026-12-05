@@ -8,7 +8,7 @@ Edit `wedding.js` to add the date, venue, schedule, attire, gift registries and 
 
 For RSVP, add the guest-facing link to a form you own in `rsvp.formUrl`. To receive replies by email, leave the form URL blank and add a public wedding email address in `rsvp.email`. The email option opens a draft for guests to send. RSVP responses are never stored in this repository.
 
-The cover uses a floral image. Replace `assets/wedding-flowers.webp` with a vertical photo and update its alternative text in `index.html` if you want to use a photo of the two of you.
+To change the cover photo, replace `assets/dennis-and-maddie.webp` with a vertical photo and update its alternative text in `index.html`.
 
 ## Preview or publish
 

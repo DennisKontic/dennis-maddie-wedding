@@ -296,6 +296,12 @@ h2 {
   padding-block: clamp(2.8rem, 8vw, 6rem);
 }
 
+.feature-text {
+  max-width: 41rem;
+  grid-template-columns: minmax(0, 1fr);
+  text-align: center;
+}
+
 .feature-copy h1 { margin-bottom: 1rem; }
 .feature-body h2 { margin-bottom: 0.7rem; }
 
@@ -312,7 +318,6 @@ h2 {
   object-fit: cover;
 }
 
-.feature-art-attire img { object-position: 45% 64%; }
 .feature-art-registry img { object-position: 84% 55%; }
 
 .note { font-size: 0.9rem; }
