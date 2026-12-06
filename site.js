@@ -48,15 +48,6 @@ function httpUrl(value) {
   }
 }
 
-putText(document.getElementById("cover-date"), wedding.date);
-
-const directions = document.getElementById("directions");
-const directionsUrl = httpUrl(wedding.venue.directionsUrl);
-if (directions && directionsUrl) {
-  directions.href = directionsUrl;
-  directions.hidden = false;
-}
-
 const schedule = document.getElementById("schedule");
 if (schedule && wedding.schedule.length) {
   for (const { time, label, description } of wedding.schedule) {

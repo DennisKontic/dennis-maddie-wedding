@@ -4,7 +4,9 @@ A wedding website with six pages for the cover, details, dress code, gift regist
 
 ## Add your information
 
-Edit `wedding.js` to add the date, venue, schedule, attire and answers for guests. Leave fields blank while the information is pending.
+Edit the date and venue in `index.html` and `details.html`.
+
+Edit `wedding.js` to add the schedule, attire and answers for guests. Leave fields blank while the information is pending.
 
 Edit the button link in `registry.html` to update the gift registry.
 
