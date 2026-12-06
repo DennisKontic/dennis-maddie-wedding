@@ -279,10 +279,29 @@ h2 {
   font-weight: 600;
 }
 
+.schedule-timezone { margin-bottom: 0.9rem; }
 .timeline { padding: 0; margin: 0; list-style: none; }
-.timeline li + li { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
-.event-time { color: var(--accent); }
-.event-label { margin-top: 0.18rem; color: var(--ink); font-weight: 650; }
+
+.timeline li {
+  display: grid;
+  grid-template-columns: 5rem minmax(0, 1fr);
+  align-items: baseline;
+  gap: 0.65rem;
+}
+
+.timeline li + li {
+  margin-top: 0.65rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--rule);
+}
+
+.event-time {
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.event-label { color: var(--ink); font-weight: 650; }
 
 .travel { max-width: 58rem; margin: 1rem auto 0; }
 

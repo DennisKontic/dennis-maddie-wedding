@@ -48,29 +48,6 @@ function httpUrl(value) {
   }
 }
 
-const schedule = document.getElementById("schedule");
-if (schedule && wedding.schedule.length) {
-  for (const { time, label, description } of wedding.schedule) {
-    const item = document.createElement("li");
-    const timeText = document.createElement("p");
-    const labelText = document.createElement("p");
-    timeText.className = "event-time";
-    labelText.className = "event-label";
-    timeText.textContent = time;
-    labelText.textContent = label;
-    item.append(timeText, labelText);
-    if (description) {
-      const detail = document.createElement("p");
-      detail.className = "note";
-      detail.textContent = description;
-      item.append(detail);
-    }
-    schedule.append(item);
-  }
-  document.getElementById("schedule-pending").hidden = true;
-  schedule.hidden = false;
-}
-
 const travel = document.getElementById("travel");
 if (travel && travel.querySelector("[data-wedding]:not([hidden])")) {
   travel.hidden = false;

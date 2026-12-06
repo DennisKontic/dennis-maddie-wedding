@@ -1,7 +1,5 @@
 // Add the wedding information here when it is ready to share with guests.
 const wedding = {
-  // Example entry: { time: "4:00 pm", label: "Ceremony", description: "" }
-  schedule: [],
   arrival: "",
   parking: "",
   travel: "",
