@@ -17,7 +17,9 @@ const wedding = {
     notes: "",
   },
   // Example entry: { name: "Our registry", url: "https://..." }
-  registries: [],
+  registries: [
+    { name: "View Our Registry", url: "https://www.myregistry.com/wedding-registry/dennis-kontic-and-maddie-higgins-st-louis-mo/5831439" },
+  ],
   rsvp: {
     deadline: "",
     formUrl: "",
