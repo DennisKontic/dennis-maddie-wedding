@@ -322,6 +322,24 @@ h2 {
 
 .note { font-size: 0.9rem; }
 .feature-copy .note { margin-top: 1.4rem; }
+.registry-page {
+  display: flex;
+  flex-direction: column;
+}
+
+.registry-page .feature {
+  flex: 1;
+  min-height: clamp(18rem, 44vh, 26rem);
+  padding-block: clamp(2.75rem, 8vh, 5rem);
+}
+
+.registry-wildflowers {
+  width: min(100%, 76rem);
+  height: auto;
+  margin-inline: auto;
+  mask-image: linear-gradient(90deg, transparent, black 4%, black 96%, transparent);
+}
+
 .registry-list { padding: 0; margin: 1.25rem 0 0; list-style: none; }
 .registry-list li + li { margin-top: 0.55rem; }
 .registry-list .button { min-width: min(13rem, 100%); justify-content: space-between; }
