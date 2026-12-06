@@ -85,29 +85,6 @@ if (travel && travel.querySelector("[data-wedding]:not([hidden])")) {
   travel.hidden = false;
 }
 
-const registryLinks = document.getElementById("registry-links");
-if (registryLinks) {
-  for (const { name, url } of wedding.registries) {
-    const linkUrl = httpUrl(url);
-    if (!name || !linkUrl) continue;
-    const item = document.createElement("li");
-    const link = document.createElement("a");
-    const arrow = document.createElement("span");
-    arrow.textContent = "↗";
-    arrow.setAttribute("aria-hidden", "true");
-    link.className = "button button-outline";
-    link.textContent = name;
-    link.href = linkUrl;
-    link.append(arrow);
-    item.append(link);
-    registryLinks.append(item);
-  }
-  if (registryLinks.childElementCount) {
-    document.getElementById("registry-pending").hidden = true;
-    registryLinks.hidden = false;
-  }
-}
-
 const rsvpPending = document.getElementById("rsvp-pending");
 if (rsvpPending) {
   const { deadline, formUrl, email } = wedding.rsvp;

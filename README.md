@@ -4,7 +4,9 @@ A wedding website with six pages for the cover, details, dress code, gift regist
 
 ## Add your information
 
-Edit `wedding.js` to add the date, venue, schedule, attire, gift registries and answers for guests. Leave fields blank while the information is pending. All pages use the same settings.
+Edit `wedding.js` to add the date, venue, schedule, attire and answers for guests. Leave fields blank while the information is pending.
+
+Edit the button link in `registry.html` to update the gift registry.
 
 For RSVP, add the guest-facing link to a form you own in `rsvp.formUrl`. To receive replies by email, leave the form URL blank and add a public wedding email address in `rsvp.email`. The email option opens a draft for guests to send. RSVP responses are never stored in this repository.
 
