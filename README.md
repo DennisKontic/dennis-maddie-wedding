@@ -6,7 +6,9 @@ A wedding website with six pages for the cover, details, dress code, gift regist
 
 Edit the date and venue in `index.html` and `details.html`. Update the schedule in `details.html` and the arrival answer in `qa.html`.
 
-Edit `wedding.js` to add attire, travel information and answers for guests. Leave fields blank while the information is pending.
+Edit the attire guidance and outfit boards in `dress-code.html` and the attire answer in `qa.html`.
+
+Edit `wedding.js` to add travel information and other answers for guests. Leave fields blank while the information is pending.
 
 Edit the button link in `registry.html` to update the gift registry.
 

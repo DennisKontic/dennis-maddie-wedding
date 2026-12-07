@@ -6,7 +6,7 @@
   <meta name="description" content="Find the date, venue and schedule for Dennis and Maddie’s wedding.">
   <meta name="theme-color" content="#f8f5ec">
   <title>Details | Dennis &amp; Maddie</title>
-  <link rel="stylesheet" href="styles.css?v=wedding-schedule">
+  <link rel="stylesheet" href="styles.css?v=attire-and-parking">
   <script src="wedding.js" defer></script>
   <script src="site.js" defer></script>
 </head>
@@ -45,7 +45,10 @@
             </div>
           </dl>
           <p class="address">200 Salt Lick Rd.<br>St. Peters, MO 63376</p>
-          <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=38.7990754%2C-90.6488131">Open in Google Maps <span aria-hidden="true">↗</span></a>
+          <div class="map-links">
+            <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=38.7990754%2C-90.6488131">Open in Google Maps <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://maps.apple.com/directions?destination=200%20Salt%20Lick%20Rd%2C%20St.%20Peters%2C%20MO%2063376&amp;mode=driving">Open in Apple Maps <span aria-hidden="true">↗</span></a>
+          </div>
         </section>
         <section class="panel" id="wedding-day-schedule">
           <h2>Wedding Day Schedule</h2>
@@ -82,6 +85,16 @@
           </ol>
         </section>
       </div>
+      <section class="panel travel" id="parking">
+        <h2>Parking</h2>
+        <figure class="parking-map">
+          <a href="assets/waters-edge-parking.webp">
+            <img src="assets/waters-edge-parking.webp" width="1838" height="1426" loading="lazy" decoding="async"
+              alt="Satellite view with a red outline around the curved parking lot to the left of the Water’s Edge Banquet Center pin">
+          </a>
+          <figcaption>Park in the main lot outlined in red next to the banquet center.</figcaption>
+        </figure>
+      </section>
       <section class="panel travel" id="travel" hidden>
         <h2>Getting there</h2>
         <p data-wedding="arrival" hidden></p>

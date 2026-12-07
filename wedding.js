@@ -3,11 +3,6 @@ const wedding = {
   arrival: "",
   parking: "",
   travel: "",
-  attire: {
-    title: "",
-    guidance: "",
-    notes: "",
-  },
   rsvp: {
     deadline: "",
     formUrl: "",
