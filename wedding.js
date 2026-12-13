@@ -5,7 +5,7 @@ const wedding = {
   travel: "",
   rsvp: {
     deadline: "",
-    formUrl: "",
+    formUrl: "https://withjoy.com/dennis-and-maddie/rsvp?utm_medium=web&utm_source=joy&utm_campaign=share_website_dialog",
     email: "",
   },
   faq: {
