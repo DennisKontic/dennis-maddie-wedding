@@ -6,7 +6,7 @@
   <meta name="description" content="Reply to Dennis and Maddie’s wedding invitation.">
   <meta name="theme-color" content="#f8f5ec">
   <title>RSVP | Dennis &amp; Maddie</title>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=rsvp-layout">
   <script src="wedding.js" defer></script>
   <script src="site.js" defer></script>
 </head>
@@ -26,38 +26,40 @@
       </nav>
     </div>
   </header>
-  <main id="main">
-    <header class="page-heading">
-      <h1>RSVP</h1>
-      <p>Please use the name listed on your invitation.</p>
-    </header>
-    <div class="wrap page-content">
-      <section class="panel rsvp-panel" aria-label="Reply to the invitation">
-        <p class="deadline" id="rsvp-deadline" hidden></p>
-        <div id="rsvp-pending">
-          <h2>RSVPs are coming soon</h2>
-          <p>We’ll share how to reply here.</p>
-        </div>
-        <a class="button" id="hosted-rsvp" hidden>Open RSVP Form <span aria-hidden="true">↗</span></a>
-        <form id="email-rsvp" hidden>
-          <label for="guest-name">Name as it appears on your invitation</label>
-          <input id="guest-name" name="guestName" autocomplete="name" maxlength="140" required>
-          <fieldset>
-            <legend>Will you attend?</legend>
-            <label class="radio"><input type="radio" name="attendance" value="Attending" required> Joyfully accepts</label>
-            <label class="radio"><input type="radio" name="attendance" value="Unable to attend" required> Regretfully declines</label>
-          </fieldset>
-          <div class="guest-fields" id="guest-fields" hidden>
-            <label for="guest-names">Other invited guests attending <span>(optional)</span></label>
-            <input id="guest-names" name="guestNames" maxlength="220" disabled>
-            <label for="dietary">Dietary requirements <span>(optional)</span></label>
-            <textarea id="dietary" name="dietary" rows="3" maxlength="400" disabled></textarea>
+  <main class="rsvp-page" id="main">
+    <div class="wrap feature feature-text">
+      <div class="feature-copy">
+        <h1>RSVP</h1>
+        <p>Please use the name listed on your invitation.</p>
+        <section class="rsvp-panel" aria-label="Reply to the invitation">
+          <p class="deadline" id="rsvp-deadline" hidden></p>
+          <div class="panel" id="rsvp-pending">
+            <h2>RSVPs are coming soon</h2>
+            <p>We’ll share how to reply here.</p>
           </div>
-          <p class="note">This opens your email app with your reply filled in. Send the email to complete your RSVP.</p>
-          <button class="button" type="submit">Open Email Draft <span aria-hidden="true">↗</span></button>
-        </form>
-      </section>
+          <a class="button button-outline" id="hosted-rsvp" hidden>Submit Your RSVP <span aria-hidden="true">↗</span></a>
+          <form class="panel" id="email-rsvp" hidden>
+            <label for="guest-name">Name as it appears on your invitation</label>
+            <input id="guest-name" name="guestName" autocomplete="name" maxlength="140" required>
+            <fieldset>
+              <legend>Will you attend?</legend>
+              <label class="radio"><input type="radio" name="attendance" value="Attending" required> Joyfully accepts</label>
+              <label class="radio"><input type="radio" name="attendance" value="Unable to attend" required> Regretfully declines</label>
+            </fieldset>
+            <div class="guest-fields" id="guest-fields" hidden>
+              <label for="guest-names">Other invited guests attending <span>(optional)</span></label>
+              <input id="guest-names" name="guestNames" maxlength="220" disabled>
+              <label for="dietary">Dietary requirements <span>(optional)</span></label>
+              <textarea id="dietary" name="dietary" rows="3" maxlength="400" disabled></textarea>
+            </div>
+            <p class="note">This opens your email app with your reply filled in. Send the email to complete your RSVP.</p>
+            <button class="button" type="submit">Open Email Draft <span aria-hidden="true">↗</span></button>
+          </form>
+        </section>
+      </div>
     </div>
+    <img class="registry-wildflowers" src="assets/registry-floral-border-hd.webp" width="2172" height="724"
+      alt="" decoding="async">
   </main>
   <footer class="site-footer">
     <div class="wrap footer-inner">

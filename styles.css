@@ -374,12 +374,14 @@ h2 {
 
 .note { font-size: 0.9rem; }
 .feature-copy .note { margin-top: 1.4rem; }
-.registry-page {
+.registry-page,
+.rsvp-page {
   display: flex;
   flex-direction: column;
 }
 
-.registry-page .feature {
+.registry-page .feature,
+.rsvp-page .feature {
   flex: 1;
   min-height: clamp(18rem, 44vh, 26rem);
   padding-block: clamp(2.75rem, 8vh, 5rem);
@@ -428,11 +430,19 @@ h2 {
 .questions details[open] summary::after { content: "−" / ""; }
 .questions details p { padding: 0 1.75rem 1.25rem 0; }
 
-.rsvp-panel { max-width: 39rem; margin-inline: auto; }
-.rsvp-panel #rsvp-pending { text-align: center; }
+.rsvp-panel { max-width: 39rem; margin: 1.25rem auto 0; }
 .rsvp-panel .deadline { margin-bottom: 1.25rem; font-weight: 600; }
 
+.rsvp-panel #hosted-rsvp {
+  min-width: min(14rem, 100%);
+  max-width: 100%;
+  min-height: 3.5rem;
+  padding-inline: clamp(1rem, 4vw, 1.65rem);
+  font-size: 0.78rem;
+}
+
 .rsvp-panel form, .guest-fields { display: grid; gap: 0.56rem; }
+.rsvp-panel form { text-align: left; }
 .rsvp-panel label, .rsvp-panel legend { font-size: 0.95rem; font-weight: 600; }
 .rsvp-panel label span { color: var(--muted); font-weight: 400; }
 
